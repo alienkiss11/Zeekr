@@ -3,34 +3,26 @@
 <head>
   <meta charset="UTF-8">
   <style>
-    * { margin: 0; padding: 0; box-sizing: border-box; }
-    html, body { width: 100%; height: 100%; overflow: hidden; background: #000; cursor: pointer; }
-    video { width: 100%; height: 100%; object-fit: cover; display: block; pointer-events: none; }
+    * { 
+      margin: 0; 
+      padding: 0; 
+      box-sizing: border-box; 
+    }
+    html, body { 
+      width: 100%; 
+      height: 100%; 
+      overflow: hidden; 
+      background: transparent; 
+    }
+    img { 
+      width: 100%; 
+      height: 100%; 
+      object-fit: cover; 
+      display: block; 
+    }
   </style>
 </head>
 <body>
-
-  <video id="myVideo" autoplay muted loop playsinline preload="auto">
-    <source src="https://ik.imagekit.io/xfmvlkn2d/zeekr8x.mp4?tr=ac-none&updatedAt=1787213056501" type="video/mp4">
-  </video>
-
-  <script>
-    const video = document.getElementById('myVideo');
-    video.muted = true;
-
-    // Функция гарантированного старта
-    function forcePlay() {
-      video.play().catch(() => {});
-    }
-
-    // Пробуем запустить сразу
-    forcePlay();
-
-    // Если браузер заблокировал, запускаем при первом же движении курсора или клике в CRM
-    window.addEventListener('mouseenter', forcePlay, { once: true });
-    window.addEventListener('mousemove', forcePlay, { once: true });
-    window.addEventListener('touchstart', forcePlay, { once: true });
-    document.addEventListener('click', forcePlay, { once: true });
-  </script>
+  <img src="https://ik.imagekit.io/xfmvlkn2d/%D0%B7%D0%B8%D0%BA%D1%80%D0%B8_00001.jpg" alt="Zeekr">
 </body>
 </html>
